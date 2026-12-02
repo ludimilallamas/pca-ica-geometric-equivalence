@@ -1,0 +1,24 @@
+{
+  "commit": "8d290661146c7189c98cc04812d37371d4b9426c",
+  "consulta": "2026-11-29",
+  "files": [
+    {
+      "arquivo": "EEG_all_epochs.npy",
+      "url": "https://raw.githubusercontent.com/ncclabsustech/EEGdenoiseNet/8d290661146c7189c98cc04812d37371d4b9426c/data/EEG_all_epochs.npy",
+      "shape": [
+        4514,
+        512
+      ],
+      "sha256": "89350579007ab18daf918a26c9f730484ba3755e861bbf8a6f68d1657843a748"
+    },
+    {
+      "arquivo": "EOG_all_epochs.npy",
+      "url": "https://raw.githubusercontent.com/ncclabsustech/EEGdenoiseNet/8d290661146c7189c98cc04812d37371d4b9426c/data/EOG_all_epochs.npy",
+      "shape": [
+        3400,
+        512
+      ],
+      "sha256": "fe31f2c22efce5da7488a1047b6f05d678e80f48d22e20a70972aaf13784fa0a"
+    }
+  ]
+}
